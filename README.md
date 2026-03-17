@@ -1,9 +1,9 @@
 AI Assisted File System Shell
 
-📌 Project Description
+Project Description
 This project is a custom shell developed in C that simulates basic file system operations and command execution. It provides a simple command-line interface similar to Linux terminal.
 
-🚀 Features
+Features
 - Custom shell interface
 - Command execution
 - File operations (create, delete, list)
@@ -11,12 +11,12 @@ This project is a custom shell developed in C that simulates basic file system o
 - Background process support
 - Basic AI assistance (planned)
 
-🛠️ Technologies Used
+Technologies Used
 - C Programming
 - Linux (Ubuntu)
 - GCC Compiler
 
-👥 Team Members
+Team Members
 - Dhruvi Patel
 - Archi Tala
 
